@@ -1,6 +1,18 @@
-***Disclaimer:***
+# Cara menggunakan Google Colab + Upload Data
+* buka 
+[https://github.com/hendragunawanipb/sample_pemilu2024/blob/main/sample_pemilu.ipynb](https://github.com/hendragunawanipb/sample_pemilu2024/blob/main/sample_pemilu.ipynb)
+* Klik tombol "Open in Colab" 
+* Login ke Google Account
+* Buka Google Drive, buat folder `sample_pemilu` 
+* Download file di [https://github.com/hendragunawanipb/sample_pemilu2024/tree/main/sample_pemilu](https://github.com/hendragunawanipb/sample_pemilu2024/tree/main/sample_pemilu) dan Ekstrak file sample_pemilu , lalu upload ke google drive `sample_pemilu`
+* Hubungkan Google Drive dengan Google Colab dengan mengklik icon Files di sidebar kiri, lalu pilih icon "Mount Drive"
+* Setelah terhubung, maka akan terlihat folder struktur, `/content/drive/MyDrive/sample_pemilu/` yg di dalamnya berisi
+  * sample_tingkat6_tps
+  * tingkat6_1000data
 
+## ***Disclaimer:***
 
+*   Sample Data diambil hanya beberapa wilayah DKI Jakarta
 *   Sample Data diambil berdasarkan format API SIREKAP pada 16/02/2024 (dikarenakan format bisa berubah/diubah oleh pihak KPU)
 
 *   Sample Data diambil berdasarkan format API URL sebagai berikut
@@ -46,6 +58,9 @@ format
     }
 }
 ```
+
+
+
 
 
 
